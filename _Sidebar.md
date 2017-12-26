@@ -1,11 +1,11 @@
 [Home](https://github.com/zhamri/MyClass-UML/wiki)
 ---
 __Structural UML Diagrams__
-1. Class diagram
-1. Component diagram
-1. Object diagram
-1. Deployment diagram
-1. Package diagram
+1. Class Diagram
+1. Component Diagram
+1. Object Diagram
+1. Deployment Diagram
+1. Package Diagram
 ---
 __Behavioral UML Diagrams__
 1. Use Case Diagram
@@ -18,5 +18,4 @@ __Behavioral UML Diagrams__
 * Use Case Specification
 ---
 * References
----
 * YouTube
